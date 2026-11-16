@@ -11,7 +11,10 @@ doelgroep: "Volwassenen (geen eetstoornissen of forensische problematiek)"
 verwijzen: "Verwijsbrief huisarts"
 wachttijd: "Vanaf november–december weer ruimte voor nieuwe behandelingen (site 21-8-2026)"
 tags: ["cgt", "emdr", "psychotherapie"]
-bijgewerkt: 2026-09-28
+bijgewerkt: 2026-11-16
+aanmeldstop: true
+aanmeldstop_toelichting: "Tot voorjaar 2027 geen ruimte voor nieuwe behandelingen in basis- en specialistische GGZ (site november 2026)"
+aanmeldstop_gemeld: 2026-11-16
 ---
 **Problematiek:** Angst, dwang, PTSS, stemmingsstoornis, SOLK, verslaving
 

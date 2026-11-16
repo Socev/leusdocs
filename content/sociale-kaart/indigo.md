@@ -11,9 +11,10 @@ doelgroep: "Volwassenen met lichte tot matige klachten"
 verwijzen: "Via ZorgDomein"
 wachttijd: "Intake 2 weken (ADHD 10, veerkracht 10); behandeling start direct na intake (site, gelezen 10-11-2026)"
 tags: ["bggz", "kortdurend", "adhd", "act", "cgt", "emdr"]
-bijgewerkt: 2026-11-10
-aanmeldstop_toelichting: "Geen contract met ONVZ en Caresq (Aevitae) in 2026: die verzekerden worden niet aangenomen"
-aanmeldstop_gemeld: 2026-11-10
+bijgewerkt: 2026-11-16
+aanmeldstop_toelichting: "Aanmeldstop voor ADHD tot minstens eind januari 2027."
+aanmeldstop_gemeld: 2026-11-16
+aanmeldstop: true
 ---
 **Problematiek:** ADHD, angst, ASS, (milde) verslaving, depressie en somberheid, persoonlijkheidsproblemen, SOLK, trauma en PTSS
 

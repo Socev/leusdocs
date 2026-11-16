@@ -8,11 +8,11 @@ adres: "Laaxumstraat 20, 3826 AJ Amersfoort"
 doelgroep: "Volwassenen"
 verwijzen: "Verwijsbrief huisarts"
 tags: ["cgt", "emdr", "act", "schematherapie", "psychotherapie", "oplossingsgericht"]
-bijgewerkt: 2026-11-10
+bijgewerkt: 2026-11-16
 aanmeldstop: true
 aanmeldstop_vanaf: 2026-05-01
-aanmeldstop_toelichting: "Zowel basis- als specialistische GGZ (site 1-5-2026)"
-aanmeldstop_gemeld: 2026-11-10
+aanmeldstop_toelichting: "Aanmeldstop voor basis-GGZ behalve ADHD-groep, en voor SGGZ (site november 2026)"
+aanmeldstop_gemeld: 2026-11-16
 ---
 **Problematiek:** AD(H)D, angst, autisme, persoonlijkheidsproblematiek, stemmingsklachten, trauma
 
