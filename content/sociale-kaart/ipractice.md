@@ -8,10 +8,10 @@ adres: "Maliebaan 81, 3581 CG Utrecht (en online)"
 doelgroep: "Volwassenen"
 verwijzen: "Via ZorgDomein"
 tags: ["cgt", "emdr", "act", "online"]
-bijgewerkt: 2026-11-10
+bijgewerkt: 2026-11-27
 aanmeldstop: true
-aanmeldstop_toelichting: "Geen nieuwe behandelingen in 2026 voor verzekerden van VGZ (en labels), Menzis en a.s.r.; geen locatie Amersfoort (site, zonder datum)"
-aanmeldstop_gemeld: 2026-11-10
+aanmeldstop_toelichting: "Aanmeldstop voor sommige verzekeraars"
+aanmeldstop_gemeld: 2026-11-27
 ---
 **Problematiek:** AD(H)D, angst, burn-out, concentratieproblemen, depressie, eenzaamheid, gedragsstoornis, genderdysforie, overspannen, perfectionisme, persoonlijkheidsstoornis, PTSS, rouw, SOLK, stress, trauma, woedeaanvallen, zelfbeeld
 
