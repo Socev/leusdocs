@@ -9,10 +9,8 @@ adres: "Kwekerijweg 2a, 3709 JA Zeist · Dalplein 61, 3762 BN Soest"
 doelgroep: "Kinderen, jongeren en volwassenen"
 verwijzen: "Verwijsbrief huisarts"
 tags: ["cgt", "emdr", "act", "neurofeedback", "buitentherapie"]
-bijgewerkt: 2026-11-30
-aanmeldstop: true
-aanmeldstop_toelichting: "Aanmeldstop op locatie Zeist en Soest (site december 2026)"
-aanmeldstop_gemeld: 2026-11-30
+bijgewerkt: 2026-12-07
+aanmeldstop_gemeld: 2026-12-07
 ---
 **Problematiek:** AD(H)D, angst en paniek, autisme, burn-out en stress, depressie, hoofdpijn, NAH, overprikkeling, slaapproblemen, trauma en PTSS, whiplash
 
