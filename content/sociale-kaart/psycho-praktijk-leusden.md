@@ -11,11 +11,11 @@ doelgroep: "Kinderen, jongeren en volwassenen"
 verwijzen: "Via ZorgDomein"
 wachttijd: "Gemiddeld 9,5 weken van aanmelding tot start behandeling (eerste helft 2026, site)"
 tags: ["ggz", "emdr", "cgt", "leusden", "psychologie"]
-bijgewerkt: 2026-11-10
+bijgewerkt: 2026-12-07
 bron: "https://sociaalleusden.nl/ggz/psycho-praktijk-leusden"
 aanmeldstop: true
-aanmeldstop_toelichting: "Alleen voor verzekerden van CZ (incl. OHRA, NN, Just) en Zilveren Kruis (incl. Interpolis, FBTO e.a.): budget 2026 op; anderen kunnen weer (site 28-10-2026)"
-aanmeldstop_gemeld: 2026-11-10
+aanmeldstop_toelichting: "Wachtlijst voor behandeling in BGGZ en SGGZ gesloten; medicatieconsulten bij psychiater wel mogelijk (site december 2026)"
+aanmeldstop_gemeld: 2026-12-07
 ---
 Hoofdvestiging Kastanjelaan 6B; nevenvestiging in GC Tabaksteeg (praktijkruimte in de apotheek), Willem Alexanderhof 1, Leusden-Zuid.
 
