@@ -10,10 +10,10 @@ doelgroep: "Pools sprekende volwassenen"
 verwijzen: "Verwijsbrief huisarts"
 wachttijd: "Amsterdam: intake ≤4 weken, therapie 10 weken (site, 24-9-2026)"
 tags: ["pools", "anderstalig", "cgt", "emdr", "schematherapie", "psychotherapie", "groepstherapie", "online"]
-bijgewerkt: 2026-12-07
-aanmeldstop_gemeld: 2026-12-07
+bijgewerkt: 2026-12-14
+aanmeldstop_gemeld: 2026-12-14
 aanmeldstop: true
-aanmeldstop_toelichting: "Gesloten voor Achmea, ASR, CZ en VGZ; DSW en ONVZ staan tegenstrijdig op de site."
+aanmeldstop_toelichting: "Gesloten voor Achmea, ASR, CZ, DSW en VGZ; Menzis, ONVZ en Zorg en Zekerheid staan tegenstrijdig op de site."
 ---
 **Problematiek:** Angst, stemming, persoonlijkheidsstoornissen, PTSS
 
