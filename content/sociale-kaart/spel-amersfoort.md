@@ -9,10 +9,10 @@ doelgroep: "Volwassenen"
 verwijzen: "Verwijsbrief huisarts"
 wachttijd: "Circa 8–12 weken (site 4-11-2026)"
 tags: ["cgt", "emdr", "schematherapie", "ipt", "mindfulness", "lichaamsgericht"]
-bijgewerkt: 2026-11-10
-aanmeldstop_gemeld: 2026-11-10
+bijgewerkt: 2026-12-14
+aanmeldstop_gemeld: 2026-12-14
 aanmeldstop: true
-aanmeldstop_toelichting: "Alleen bij Astrid Bouwhuis; bij de andere behandelaars wachtlijst van circa 8–12 weken (site 4-11-2026)"
+aanmeldstop_toelichting: "Aanmeldstop; wachtlijst gesloten (site 10-12-2026)"
 ---
 **Problematiek:** Burn-out, depressie, dwang, GAS, paniek, rouw, sociale Angst, trauma, ziektevrees
 
