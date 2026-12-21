@@ -11,10 +11,8 @@ doelgroep: "Volwassenen"
 verwijzen: "Verwijsbrief huisarts"
 wachttijd: "Intake 8 weken; start behandeling vanaf begin november 2026 (site 9-9-2026)"
 tags: ["cgt", "emdr", "act", "ipt", "mindfulness", "systeemtherapie", "oplossingsgericht"]
-bijgewerkt: 2026-11-27
-aanmeldstop_gemeld: 2026-11-27
-aanmeldstop: true
-aanmeldstop_toelichting: "Voorlopig geen ruimte voor nieuwe cliënten."
+bijgewerkt: 2026-12-21
+aanmeldstop_gemeld: 2026-12-21
 ---
 **Problematiek:** Angst en fobie, burn-out en overspannenheid, depressie, dwang, levensfase problematiek, rouw, schuldgevoelens, zelfbeeld
 
