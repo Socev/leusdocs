@@ -10,10 +10,10 @@ doelgroep: "Volwassenen"
 verwijzen: "Verwijsbrief huisarts"
 wachttijd: "12 weken bij Renee en Loes; behandelingen starten pas in januari 2027 (site okt 2026)"
 tags: ["buitentherapie"]
-bijgewerkt: 2026-11-27
+bijgewerkt: 2026-12-21
 aanmeldstop: true
-aanmeldstop_toelichting: "Aanmeldstop bij een aantal therapeuten"
-aanmeldstop_gemeld: 2026-11-27
+aanmeldstop_toelichting: "Aanmeldstop bij Renee, Annefleur (t/m febr. 2027), Carmen en Mèlanie (site november 2026)."
+aanmeldstop_gemeld: 2026-12-21
 ---
 **Problematiek:** Rouw en verlies, zwangerschap & (in)fertilitiet
 
